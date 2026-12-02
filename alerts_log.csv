@@ -770,3 +770,5 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-02 10:05,NIFTY,Nifty 50,ORB,PE,25700,2026-12-08,25633.25,,3,195,20.35,68.15,232.85
 2026-12-02 10:00,NATURALGAS,Natural Gas,ORB,PE,,nearest,3.53,,1,1250,0.27,0.81,
 2026-12-02 10:00,NATURALGAS,Natural Gas,VWAP,PE,,nearest,3.53,,1,1250,0.52,1.5,
+2026-12-02 10:10,BANKNIFTY,Bank Nifty,ORB,PE,63500,2026-12-29,63433.3,,1,30,77.45,252.8,1258.45
+2026-12-02 10:05,CRUDEOIL,Crude Oil,VWAP,CE,,nearest,86.7,,1,100,4.0,12.0,
