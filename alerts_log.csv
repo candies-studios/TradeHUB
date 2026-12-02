@@ -796,3 +796,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-02 13:00,SENSEX,BSE Sensex,EMA,CE,83300,2026-12-03,83434.98,50.1,1,20,68.0,135.0,377.7
 2026-12-02 13:50,CRUDEOIL,Crude Oil,RSI,PE,,nearest,87.76,66.0,1,100,16.0,32.0,
 2026-12-02 20:15,GOLDM,Gold Mini,EMA,PE,,nearest,3670.7,46.6,1,10,215.0,430.0,
+2026-12-02 20:55,GOLDM,Gold Mini,EMA,PE,,nearest,3672.2,45.2,1,10,180.0,360.0,
