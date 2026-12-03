@@ -811,3 +811,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-03 10:50,CRUDEOIL,Crude Oil,RSI,CE,,nearest,86.77,30.6,1,100,9.0,18.0,
 2026-12-03 10:55,CRUDEOIL,Crude Oil,RSI,CE,,nearest,86.74,30.0,1,100,9.0,18.0,
 2026-12-03 10:50,NATURALGAS,Natural Gas,RSI,CE,,nearest,3.49,38.2,1,1250,0.38,0.76,
+2026-12-03 11:00,CRUDEOIL,Crude Oil,ORB,PE,,nearest,86.62,,1,100,7.5,22.0,
