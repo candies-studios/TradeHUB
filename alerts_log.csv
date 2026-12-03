@@ -808,3 +808,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-03 10:10,NIFTY,Nifty 50,EMA,PE,25650,2026-12-08,25602.1,43.0,3,195,20.0,40.0,202.35
 2026-12-03 10:20,CRUDEOIL,Crude Oil,EMA,CE,,nearest,87.02,51.0,1,100,4.5,9.0,
 2026-12-03 10:45,GOLDM,Gold Mini,EMA,PE,,nearest,3677.6,44.1,1,10,215.0,430.0,
+2026-12-03 10:50,CRUDEOIL,Crude Oil,RSI,CE,,nearest,86.77,30.6,1,100,9.0,18.0,
