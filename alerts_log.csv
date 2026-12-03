@@ -828,3 +828,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-03 19:15,SILVERM,Silver Mini,EMA,PE,,nearest,46.26,43.6,1,5,605.0,1210.0,
 2026-12-03 19:15,NATURALGAS,Natural Gas,EMA,CE,,nearest,3.52,58.5,1,1250,1.5,3.0,
 2026-12-03 19:20,SILVERM,Silver Mini,EMA,PE,,nearest,46.3,44.7,1,5,615.0,1230.0,
+2026-12-03 19:45,NATURALGAS,Natural Gas,EMA,PE,,nearest,3.48,45.9,1,1250,1.5,3.0,
