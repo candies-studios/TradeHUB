@@ -841,3 +841,6 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-04 09:40,GOLDM,Gold Mini,RSI,CE,,nearest,3713.9,30.1,1,10,135.0,270.0,
 2026-12-04 09:45,CRUDEOIL,Crude Oil,RSI,CE,,nearest,83.66,33.7,1,100,7.0,14.0,
 2026-12-04 09:50,SILVERM,Silver Mini,ORB,PE,,nearest,44.65,,1,5,155.0,465.0,
+2026-12-04 10:05,NIFTY,Nifty 50,EMA,PE,25550,2026-12-08,25505.9,35.0,3,195,20.0,40.0,187.25
+2026-12-04 10:00,GOLDM,Gold Mini,RSI,CE,,nearest,3713.2,33.1,1,10,110.0,220.0,
+2026-12-04 10:00,NATURALGAS,Natural Gas,VWAP,CE,,nearest,3.71,,1,1250,0.43,1.5,
