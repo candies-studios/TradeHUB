@@ -896,3 +896,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-07 11:55,SILVERM,Silver Mini,EMA,CE,,nearest,46.11,51.9,1,5,385.0,770.0,
 2026-12-07 12:00,GOLDM,Gold Mini,EMA,CE,,nearest,3793.0,50.4,1,10,155.0,310.0,
 2026-12-07 12:15,SILVERM,Silver Mini,EMA,CE,,nearest,46.06,50.0,1,5,420.0,840.0,
+2026-12-07 12:25,SILVERM,Silver Mini,EMA,PE,,nearest,45.99,46.9,1,5,390.0,780.0,
