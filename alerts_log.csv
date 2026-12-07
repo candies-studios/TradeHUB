@@ -894,3 +894,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-07 12:00,NIFTY,Nifty 50,EMA,PE,25800,2026-12-08,25736.8,45.6,3,195,20.0,40.0,118.6
 2026-12-07 11:55,GOLDM,Gold Mini,EMA,CE,,nearest,3795.8,53.8,1,10,155.0,310.0,
 2026-12-07 11:55,SILVERM,Silver Mini,EMA,CE,,nearest,46.11,51.9,1,5,385.0,770.0,
+2026-12-07 12:00,GOLDM,Gold Mini,EMA,CE,,nearest,3793.0,50.4,1,10,155.0,310.0,
