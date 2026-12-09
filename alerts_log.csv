@@ -966,3 +966,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-09 09:20,NATURALGAS,Natural Gas,EMA,CE,,nearest,3.58,56.5,1,1250,0.28,0.56,
 2026-12-09 09:40,NIFTY,Nifty 50,EMA,CE,25950,2026-12-15,26011.1,60.2,3,195,20.0,40.0,244.45
 2026-12-09 09:50,BANKNIFTY,Bank Nifty,RSI,PE,64600,2026-12-29,64455.4,64.0,1,30,90.0,180.0,1050.8
+2026-12-09 09:45,SILVERM,Silver Mini,ORB,CE,,nearest,45.6,,1,5,245.0,735.0,
