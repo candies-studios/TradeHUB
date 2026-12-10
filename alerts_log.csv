@@ -994,3 +994,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-10 09:35,GOLDM,Gold Mini,ORB,PE,,nearest,3800.1,,1,10,115.0,345.0,
 2026-12-10 09:35,NATURALGAS,Natural Gas,VWAP,CE,,nearest,3.68,,1,1250,0.51,1.5,
 2026-12-10 09:55,BANKNIFTY,Bank Nifty,EMA,PE,64200,2026-12-29,64104.85,41.7,1,30,99.0,200.0,990.75
+2026-12-10 10:00,NIFTY,Nifty 50,EMA,PE,25950,2026-12-15,25881.95,41.5,3,195,20.0,40.0,199.5
