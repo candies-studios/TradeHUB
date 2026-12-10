@@ -1000,3 +1000,6 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-10 10:25,GOLDM,Gold Mini,RSI,CE,,nearest,3821.9,41.1,1,10,235.0,470.0,
 2026-12-10 10:25,SILVERM,Silver Mini,RSI,CE,,nearest,45.98,37.6,1,5,660.0,1320.0,
 2026-12-10 10:25,CRUDEOIL,Crude Oil,RSI,CE,,nearest,82.07,49.2,1,100,10.0,20.0,
+2026-12-10 10:30,GOLDM,Gold Mini,RSI,CE,,nearest,3824.7,43.1,1,10,240.0,480.0,
+2026-12-10 10:30,SILVERM,Silver Mini,RSI,CE,,nearest,46.06,39.8,1,5,675.0,1350.0,
+2026-12-10 10:30,CRUDEOIL,Crude Oil,RSI,CE,,nearest,82.08,49.7,1,100,10.0,20.0,
