@@ -987,3 +987,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-09 20:10,CRUDEOIL,Crude Oil,RSI,PE,,nearest,83.14,66.2,1,100,16.0,32.0,
 2026-12-09 20:45,SILVERM,Silver Mini,RSI,PE,,nearest,46.39,69.9,1,5,390.0,780.0,
 2026-12-09 21:25,CRUDEOIL,Crude Oil,RSI,CE,,nearest,82.28,34.3,1,100,17.0,34.0,
+2026-12-10 09:20,NATURALGAS,Natural Gas,RSI,CE,,nearest,3.68,42.6,1,1250,0.4,0.8,
