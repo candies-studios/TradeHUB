@@ -1019,3 +1019,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-10 14:25,NIFTY,Nifty 50,RSI,CE,25700,2026-12-15,25753.05,30.8,3,195,20.0,40.0,216.7
 2026-12-10 14:25,SENSEX,BSE Sensex,RSI,CE,84000,2026-12-10,83967.89,31.5,1,20,54.0,110.0,39.9
 2026-12-10 20:40,CRUDEOIL,Crude Oil,EMA,PE,,nearest,82.44,42.5,1,100,20.0,40.0,
+2026-12-10 21:00,SILVERM,Silver Mini,RSI,CE,,nearest,44.62,30.8,1,5,745.0,1490.0,
