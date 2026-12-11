@@ -1032,3 +1032,5 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-11 09:40,NATURALGAS,Natural Gas,VWAP,CE,,nearest,4.04,,1,1250,0.86,2.5,
 2026-12-11 09:50,BANKNIFTY,Bank Nifty,VWAP,PE,63800,2026-12-29,63656.6,,1,30,56.7,183.05,1036.0
 2026-12-11 10:10,BANKNIFTY,Bank Nifty,RSI,CE,63600,2026-12-29,63686.55,36.4,1,30,125.0,250.0,1217.05
+2026-12-11 10:15,GOLDM,Gold Mini,EMA,CE,,nearest,3674.3,55.2,1,10,115.0,230.0,
+2026-12-11 10:10,SILVERM,Silver Mini,EMA,CE,,nearest,42.81,56.0,1,5,230.0,460.0,
