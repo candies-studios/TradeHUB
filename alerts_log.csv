@@ -1046,3 +1046,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-11 11:40,GOLDM,Gold Mini,VWAP,PE,,nearest,3673.7,,1,10,110.0,330.0,
 2026-12-11 11:55,NIFTY,Nifty 50,EMA,CE,25650,2026-12-15,25704.05,54.6,3,195,20.0,40.0,200.85
 2026-12-11 11:50,SILVERM,Silver Mini,EMA,PE,,nearest,42.72,46.4,1,5,295.0,590.0,
+2026-12-11 12:10,BANKNIFTY,Bank Nifty,EMA,CE,63500,2026-12-29,63632.5,49.9,1,30,65.0,130.0,1221.75
