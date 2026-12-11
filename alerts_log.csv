@@ -1023,3 +1023,5 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-10 21:20,CRUDEOIL,Crude Oil,RSI,CE,,nearest,81.81,30.3,1,100,21.0,42.0,
 2026-12-10 22:45,CRUDEOIL,Crude Oil,EMA,CE,,nearest,82.09,55.3,1,100,18.0,36.0,
 2026-12-10 22:45,NATURALGAS,Natural Gas,EMA,PE,,nearest,3.91,50.1,1,1250,1.5,3.0,
+2026-12-11 09:30,NIFTY,Nifty 50,RSI,CE,25600,2026-12-15,25667.95,34.0,3,195,20.0,40.0,214.5
+2026-12-11 09:20,NATURALGAS,Natural Gas,VWAP,CE,,nearest,4.04,,1,1250,0.93,3.0,
