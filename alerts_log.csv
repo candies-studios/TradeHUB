@@ -1043,3 +1043,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-11 11:00,CRUDEOIL,Crude Oil,VWAP,PE,,nearest,79.62,,1,100,8.0,24.0,
 2026-12-11 11:10,NIFTY,Nifty 50,VWAP,PE,25700,2026-12-15,25669.4,,3,195,14.5,48.45,169.05
 2026-12-11 11:25,NIFTY,Nifty 50,VWAP,PE,25700,2026-12-15,25647.05,,3,195,19.45,66.75,181.0
+2026-12-11 11:40,GOLDM,Gold Mini,VWAP,PE,,nearest,3673.7,,1,10,110.0,330.0,
