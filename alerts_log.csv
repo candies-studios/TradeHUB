@@ -1084,3 +1084,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-14 13:55,SILVERM,Silver Mini,RSI,CE,,nearest,42.9,30.8,1,5,300.0,600.0,
 2026-12-14 14:10,NIFTY,Nifty 50,EMA,PE,25900,2026-12-15,25858.7,47.4,3,195,20.0,40.0,102.45
 2026-12-14 14:05,NATURALGAS,Natural Gas,EMA,CE,,nearest,3.93,57.4,1,1250,0.99,2.0,
+2026-12-14 14:15,CRUDEOIL,Crude Oil,EMA,CE,,nearest,77.92,56.0,1,100,15.0,30.0,
