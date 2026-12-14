@@ -1062,3 +1062,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-11 22:00,SILVERM,Silver Mini,EMA,CE,,nearest,43.4,56.7,1,5,380.0,760.0,
 2026-12-11 22:00,CRUDEOIL,Crude Oil,EMA,CE,,nearest,76.75,49.6,1,100,20.0,40.0,
 2026-12-14 09:30,CRUDEOIL,Crude Oil,ORB,CE,,nearest,77.97,,1,100,7.5,22.0,
+2026-12-14 09:50,BANKNIFTY,Bank Nifty,EMA,PE,64400,2026-12-29,64344.2,46.8,1,30,105.0,210.0,925.0
