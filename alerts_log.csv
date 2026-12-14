@@ -1070,3 +1070,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-14 10:35,SENSEX,BSE Sensex,EMA,CE,84500,2026-12-17,84570.01,53.6,1,20,85.0,170.0,531.35
 2026-12-14 11:05,CRUDEOIL,Crude Oil,RSI,PE,,nearest,78.08,68.7,1,100,8.5,17.0,
 2026-12-14 11:50,BANKNIFTY,Bank Nifty,VWAP,PE,64200,2026-12-29,64117.5,,1,30,52.95,171.45,930.4
+2026-12-14 11:50,CRUDEOIL,Crude Oil,EMA,PE,,nearest,77.8,49.4,1,100,8.5,17.0,
