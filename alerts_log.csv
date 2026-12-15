@@ -1104,3 +1104,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-15 10:00,SENSEX,BSE Sensex,EMA,PE,84300,2026-12-17,84235.31,39.7,1,20,160.0,320.0,408.9
 2026-12-15 10:00,NATURALGAS,Natural Gas,EMA,CE,,nearest,3.88,54.9,1,1250,0.38,0.76,
 2026-12-15 10:05,NATURALGAS,Natural Gas,ORB,CE,,nearest,3.89,,1,1250,0.48,1.5,
+2026-12-15 10:10,SENSEX,BSE Sensex,EMA,PE,84500,2026-12-17,84386.2,48.0,1,20,165.0,330.0,432.1
