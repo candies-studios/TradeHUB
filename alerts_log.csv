@@ -1121,3 +1121,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-15 12:30,NATURALGAS,Natural Gas,VWAP,CE,,nearest,3.92,,1,1250,0.75,2.0,
 2026-12-15 12:40,BANKNIFTY,Bank Nifty,EMA,CE,64100,2026-12-29,64210.75,56.6,1,30,70.0,140.0,1051.6
 2026-12-15 12:40,CRUDEOIL,Crude Oil,EMA,PE,,nearest,77.66,40.3,1,100,7.0,14.0,
+2026-12-15 12:50,SILVERM,Silver Mini,RSI,PE,,nearest,42.95,69.6,1,5,210.0,420.0,
