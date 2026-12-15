@@ -1114,3 +1114,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-15 11:30,SENSEX,BSE Sensex,EMA,CE,84300,2026-12-17,84393.62,51.9,1,20,71.0,140.0,446.4
 2026-12-15 11:35,NATURALGAS,Natural Gas,RSI,PE,,nearest,3.92,69.5,1,1250,0.54,1.0,
 2026-12-15 11:45,GOLDM,Gold Mini,EMA,PE,,nearest,3713.1,45.7,1,10,120.0,240.0,
+2026-12-15 11:50,SILVERM,Silver Mini,VWAP,CE,,nearest,42.71,,1,5,285.0,855.0,
