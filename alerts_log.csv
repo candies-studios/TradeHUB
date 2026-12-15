@@ -1098,3 +1098,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-15 09:30,BANKNIFTY,Bank Nifty,PDH,CE,64600,2026-12-29,64716.25,,1,30,45.1,142.15,1080.05
 2026-12-15 09:30,CRUDEOIL,Crude Oil,EMA,CE,,nearest,77.49,54.4,1,100,8.0,16.0,
 2026-12-15 09:35,GOLDM,Gold Mini,VWAP,CE,,nearest,3716.2,,1,10,71.0,215.0,
+2026-12-15 09:45,BANKNIFTY,Bank Nifty,RSI,PE,64700,2026-12-29,64610.6,67.9,1,30,96.0,190.0,898.95
