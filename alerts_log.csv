@@ -1146,3 +1146,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-16 11:35,GOLDM,Gold Mini,ORB,PE,,nearest,3702.4,,1,10,89.0,265.0,
 2026-12-16 11:35,NATURALGAS,Natural Gas,RSI,PE,,nearest,3.9,68.8,1,1250,0.67,1.5,
 2026-12-16 12:00,NATURALGAS,Natural Gas,VWAP,CE,,nearest,3.9,,1,1250,0.74,2.0,
+2026-12-16 12:10,NATURALGAS,Natural Gas,RSI,PE,,nearest,3.92,68.3,1,1250,1.0,2.0,
