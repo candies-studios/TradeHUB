@@ -1189,3 +1189,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-17 17:30,GOLDM,Gold Mini,EMA,CE,,nearest,3698.6,53.3,1,10,78.0,155.0,
 2026-12-17 17:35,GOLDM,Gold Mini,EMA,CE,,nearest,3698.0,51.9,1,10,82.0,165.0,
 2026-12-17 17:40,GOLDM,Gold Mini,EMA,CE,,nearest,3697.5,50.8,1,10,82.0,165.0,
+2026-12-17 19:20,GOLDM,Gold Mini,EMA,PE,,nearest,3698.6,44.2,1,10,185.0,370.0,
