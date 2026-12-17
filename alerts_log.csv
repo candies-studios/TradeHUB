@@ -1175,3 +1175,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-17 09:45,NIFTY,Nifty 50,VWAP,PE,25550,2026-12-22,25500.75,,3,195,28.55,103.3,192.5
 2026-12-17 09:45,NATURALGAS,Natural Gas,EMA,PE,,nearest,3.94,36.8,1,1250,0.8,1.5,
 2026-12-17 09:50,CRUDEOIL,Crude Oil,RSI,PE,,nearest,79.93,67.5,1,100,7.0,14.0,
+2026-12-17 10:05,NIFTY,Nifty 50,RSI,CE,25500,2026-12-22,25530.85,40.7,3,195,20.0,40.0,207.9
