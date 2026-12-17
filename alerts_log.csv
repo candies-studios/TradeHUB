@@ -1187,3 +1187,4 @@ alert_time,instrument,name,strategy,side,strike,expiry,underlying,rsi,lots,qty,s
 2026-12-17 10:50,SILVERM,Silver Mini,PDH,CE,,nearest,43.13,,1,5,315.0,945.0,
 2026-12-17 10:50,CRUDEOIL,Crude Oil,VWAP,CE,,nearest,79.97,,1,100,6.5,20.0,
 2026-12-17 17:30,GOLDM,Gold Mini,EMA,CE,,nearest,3698.6,53.3,1,10,78.0,155.0,
+2026-12-17 17:35,GOLDM,Gold Mini,EMA,CE,,nearest,3698.0,51.9,1,10,82.0,165.0,
